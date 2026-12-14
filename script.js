@@ -10,8 +10,13 @@ document.addEventListener("DOMContentLoaded", () => {
     const googleMap = document.getElementById("googleMap");
     const modalClose = document.getElementById("modalClose");
 
+    // 追加：コメントとURL
+    const modalComment = document.getElementById("modalComment");
+    const modalUrl = document.getElementById("modalUrl");
+
     if (!gallery || !modal || !modalImg || !modalImg2 ||
-        !mapContainer || !googleMap || !modalClose) {
+        !mapContainer || !googleMap || !modalClose ||
+        !modalComment || !modalUrl) {
         console.error("必要なHTML要素が見つかりません");
         return;
     }
@@ -67,6 +72,7 @@ document.addEventListener("DOMContentLoaded", () => {
         modalImg.alt = img.alt || "選択した店舗の画像";
         modalImg.style.display = "block";
 
+        // 2枚目の画像
         const secondImage = img.dataset.secondImage;
 
         modalImg2.onerror = null;
@@ -85,6 +91,24 @@ document.addEventListener("DOMContentLoaded", () => {
             modalImg2.style.display = "block";
         }
 
+        // 追加：一言コメント
+        const comment = img.dataset.comment || "";
+
+        modalComment.textContent = comment;
+        modalComment.style.display = comment ? "block" : "none";
+
+        // 追加：ホームページURL
+        const url = img.dataset.url || "";
+
+        if (url) {
+            modalUrl.href = url;
+            modalUrl.style.display = "inline-block";
+        } else {
+            modalUrl.removeAttribute("href");
+            modalUrl.style.display = "none";
+        }
+
+        // Googleマップ
         const lat = img.dataset.lat;
         const lng = img.dataset.lng;
 
@@ -119,6 +143,13 @@ document.addEventListener("DOMContentLoaded", () => {
         modalImg2.alt = "";
         modalImg2.style.display = "none";
         modalImg2.onerror = null;
+
+        // 追加：コメントとURLをリセット
+        modalComment.textContent = "";
+        modalComment.style.display = "none";
+
+        modalUrl.removeAttribute("href");
+        modalUrl.style.display = "none";
 
         googleMap.removeAttribute("src");
         mapContainer.style.display = "none";
