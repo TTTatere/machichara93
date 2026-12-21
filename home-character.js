@@ -1,4 +1,3 @@
-
 const characters = [
     "images/dojo_sq.jpg",
     "images/houseclub_sq.jpg",
@@ -53,8 +52,13 @@ selectedCharacters.forEach((src, index) => {
     const img = document.createElement("img");
 
     img.src = src;
-    img.alt = "地域企業のキャラクター";
+    img.alt = "";
+
     img.className = "floating-character";
+
+    img.onerror = () => {
+        console.error("画像が見つかりません:", src);
+    };
 
     const position = selectedPositions[index];
 
