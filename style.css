@@ -27,7 +27,6 @@ a {
     color: inherit;
 }
 
-/* ヘッダー */
 
 .header {
     position: fixed;
@@ -69,7 +68,6 @@ a {
     color: #fff;
 }
 
-/* ホーム */
 
 .hero {
     position: relative;
@@ -150,7 +148,6 @@ a {
     transform: translateY(-3px);
 }
 
-/* ギャラリー見出し */
 
 .gallery-title {
     text-align: center;
@@ -166,8 +163,6 @@ a {
 .gallery-title p {
     font-size: 18px;
 }
-
-/* 地域切り替えボタン */
 
 .filter-buttons {
     display: flex;
@@ -197,8 +192,6 @@ a {
     color: #fff;
 }
 
-/* ギャラリー全体 */
-
 #gallery {
     display: block;
     width: 90%;
@@ -220,7 +213,6 @@ a {
     border-bottom: 2px solid #333;
 }
 
-/* カードを横4列に配置 */
 
 .gallery-grid {
     display: grid;
@@ -267,14 +259,12 @@ a {
     color: #666;
 }
 
-/* 絞り込み時の非表示設定 */
 
 .hide,
 .section-hidden {
     display: none !important;
 }
 
-/* モーダル */
 
 .modal {
     position: fixed;
@@ -473,7 +463,6 @@ footer {
     }
 }
 
-/* スマートフォン */
 
 @media (max-width: 600px) {
     body {
