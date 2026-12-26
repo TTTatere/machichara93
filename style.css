@@ -27,7 +27,6 @@ a {
     color: inherit;
 }
 
-
 .header {
     position: fixed;
     top: 0;
@@ -67,7 +66,6 @@ a {
     background: #333;
     color: #fff;
 }
-
 
 .hero {
     position: relative;
@@ -148,7 +146,6 @@ a {
     transform: translateY(-3px);
 }
 
-
 .gallery-title {
     text-align: center;
     margin: 60px 0 35px;
@@ -213,7 +210,6 @@ a {
     border-bottom: 2px solid #333;
 }
 
-
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -259,12 +255,10 @@ a {
     color: #666;
 }
 
-
 .hide,
 .section-hidden {
     display: none !important;
 }
-
 
 .modal {
     position: fixed;
@@ -313,6 +307,47 @@ a {
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
 }
 
+.modal-info {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.modal-info p {
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: #555;
+}
+
+.official-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-width: 230px;
+    padding: 13px 25px;
+    background: #333;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.official-button:hover {
+    background: #555;
+    transform: translateY(-3px);
+}
+
+.official-icon {
+    font-size: 19px;
+    line-height: 1;
+}
+
+.official-button:focus-visible {
+    outline: 3px solid #888;
+    outline-offset: 4px;
+}
+
 .map-container {
     display: block;
     width: 100%;
@@ -349,8 +384,6 @@ a {
 .modal-close:hover {
     background: #ddd;
 }
-
-/* サイトについて */
 
 .about {
     max-width: 1200px;
@@ -394,15 +427,11 @@ a {
     font-size: 15px;
 }
 
-/* フッター */
-
 footer {
     min-height: 80px;
     background: #333;
     margin-top: 60px;
 }
-
-/* スクロールバー */
 
 ::-webkit-scrollbar {
     width: 10px;
@@ -420,8 +449,6 @@ footer {
 ::-webkit-scrollbar-thumb:hover {
     background: #888;
 }
-
-/* タブレット */
 
 @media (max-width: 900px) {
     .header {
@@ -462,7 +489,6 @@ footer {
         font-size: 46px;
     }
 }
-
 
 @media (max-width: 600px) {
     body {
@@ -577,6 +603,15 @@ footer {
     .modal-images img {
         width: 100%;
         max-height: 35vh;
+    }
+
+    .modal-info {
+        margin: 20px 0;
+    }
+
+    .official-button {
+        width: 100%;
+        max-width: 280px;
     }
 
     .map-container {
